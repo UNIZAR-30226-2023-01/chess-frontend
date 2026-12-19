@@ -40,7 +40,7 @@
     "react-scroll-trigger": "0.6.14",
     "react-timer-hook": "3.0.5",
     "sitemap": "7.1.1",
-    "socket.io-client": "4.6.1",
+    "socket.io-client": "4.8.4",
     "swr": "2.1.5"
   },
   "devDependencies": {
