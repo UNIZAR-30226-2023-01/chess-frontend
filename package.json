@@ -46,7 +46,7 @@
   "devDependencies": {
     "@babel/eslint-parser": "7.19.1",
     "@babel/preset-react": "7.18.6",
-    "@cypress/code-coverage": "3.10.0",
+    "@cypress/code-coverage": "4.1.4",
     "@next/eslint-plugin-next": "13.1.6",
     "autoprefixer": "10.4.13",
     "eslint": "8.32.0",
